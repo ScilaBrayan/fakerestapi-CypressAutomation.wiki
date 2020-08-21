@@ -48,3 +48,19 @@ module.exports = (on, config) => {
     "mocha:generate": "marge full_report.json",
   }
 ```
+
+### Arquivo `reporter-config.json`
+
+
+```
+{
+    "reporterEnabled": "mochawesome",
+    "mochawesomeReporterOptions": {
+        "reportDir": "mochawesome-report",
+        "quiet": true,
+        "html": false,
+        "overwrite": true,
+        "json": true
+    }
+}
+```
