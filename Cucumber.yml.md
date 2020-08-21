@@ -1,3 +1,4 @@
+`
 # This is a basic workflow to help you get started with Actions
 
 name: CI
@@ -50,3 +51,4 @@ jobs:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         BRANCH: cucumber-report
         FOLDER: cypress/reports/report-html 
+`
